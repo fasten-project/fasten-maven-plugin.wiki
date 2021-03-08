@@ -23,7 +23,7 @@ This Maven plugin is generally used in a pom.xml descriptor to indicate the vers
               <risks>
                 <risk>
                   <!-- Enable quality metrics based risk analysis -->
-                  <type>quality</type>
+                  <type>fasten.quality</type>
 
                   <!-- Don't fail the build if a quality problem is found in one of the dependencies -->
                   <failOnRisk>false</failOnRisk>
@@ -40,15 +40,15 @@ This Maven plugin is generally used in a pom.xml descriptor to indicate the vers
                 </risk>
                 <risk>
                   <!-- Enable license incompatibilities based risk analysis -->
-                  <type>license</type>
+                  <type>fasten.license</type>
                 </risk>
                 <risk>
                   <!-- Enable security vulnerabilities based risk analysis -->
-                  <type>security</type>
+                  <type>fasten.security</type>
                 </risk>
                 <risk>
                   <!-- Enable binary compatibility based risk analysis -->
-                  <type>binary</type>
+                  <type>fasten.binary</type>
                 </risk>
               </risks>
             </configuration>
