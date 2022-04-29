@@ -10,7 +10,7 @@ This Maven plugin is generally used in a pom.xml descriptor to indicate the vers
       <plugin>
         <groupId>eu.fasten</groupId>
         <artifactId>fasten-maven-plugin</artifactId>
-        <version>1.0</version>
+        <version>0.1</version>
         <executions>
           <execution>
             <goals>
